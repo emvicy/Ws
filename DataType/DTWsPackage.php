@@ -12,7 +12,7 @@ class DTWsPackage
 {
 	use TraitDataType;
 
-	public const DTHASH = 'b611fac424a58f390b83600c6c0b3b65';
+	public const DTHASH = '05151d5abec7912c60eabc6230258ce9';
 
 	/**
 	 * @required true
@@ -82,7 +82,7 @@ class DTWsPackage
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTWsPackage.set_sApp.before', $oDTValue);
-		$this->sApp = (string) $oDTValue->get_mValue();
+		$this->sApp =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -96,7 +96,7 @@ class DTWsPackage
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTWsPackage.set_sAction.before', $oDTValue);
-		$this->sAction = (string) $oDTValue->get_mValue();
+		$this->sAction =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -110,7 +110,7 @@ class DTWsPackage
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTWsPackage.set_sData.before', $oDTValue);
-		$this->sData = (string) $oDTValue->get_mValue();
+		$this->sData =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}
@@ -124,7 +124,7 @@ class DTWsPackage
 	{
 		$oDTValue = DTValue::create()->set_mValue($mValue); 
 		\MVC\Event::run('DTWsPackage.set_sType.before', $oDTValue);
-		$this->sType = (string) $oDTValue->get_mValue();
+		$this->sType =  (string) $oDTValue->get_mValue() ;
 
 		return $this;
 	}

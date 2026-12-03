@@ -1,7 +1,11 @@
 
 # Ws
 
-a WebSocket module for Emvicy2 (2.x) PHP Framework: https://github.com/emvicy/Emvicy/tree/2.x
+Simple WebSocket server implemented in PHP;   
+A module for Emvicy PHP Framework:
+
+- https://github.com/emvicy/Emvicy/tree/2.x ✔
+- https://github.com/emvicy/Emvicy/tree/3.x ✔
 
 ---
 
@@ -233,3 +237,11 @@ _complete real-life example_
 </VirtualHost>
 </IfModule>
 ~~~
+
+---
+
+## Repositories
+
+- Original: https://github.com/bloatless/php-websocket
+  - ↳ Fork: https://github.com/michelmelo/php-websocket
+    - ↳ Fork: https://github.com/gueff/php-websocket
